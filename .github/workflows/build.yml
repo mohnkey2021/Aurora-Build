@@ -13,4 +13,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: aurora-probe-apk
-          path: aurora-probe/app/build/outputs/apk/debug/app-debug.apk
+          path: aurora-v2/app/build/outputs/apk/debug/app-debug.apk
